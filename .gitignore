@@ -1,0 +1,54 @@
+# ==============================================================================
+# GEOINT - .gitignore
+# Mantém rastreados: codigo-fonte, requirements.txt, e:
+#   - 4_outputs/               (relatorios, dossie, figuras e manuscrito final)
+#   - 1_dataset/alvos.csv  (tabela de verdade de campo)
+# Ignora dados/artefatos binarios grandes e regeneraveis pelos scripts do pipeline.
+# ==============================================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Ambientes virtuais ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- IDEs / Editores ---
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# --- Sistema operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Claude Code (config local da maquina, nao publica) ---
+.claude/
+
+# --- Pesos de modelo (baixados automaticamente / grandes binarios) ---
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# --- Artefatos de dataset gerados pelo pipeline (regeneraveis via scripts 01-03) ---
+1_dataset/raw_tiles/
+1_dataset/yolo_format/
+1_dataset/yolo_augmented/
+
+# --- Artefatos de treino (pesos e logs; regeneraveis via 04_train_yolov8_obb.py) ---
+3_models/
+
+# --- Runs temporarios do Ultralytics (fora da estrutura oficial do projeto) ---
+runs/
