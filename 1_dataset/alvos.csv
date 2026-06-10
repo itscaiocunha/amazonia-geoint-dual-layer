@@ -1,0 +1,18 @@
+ID_Alvo,Latitude,Longitude,Territorio,Comprimento_Est_Metros,Status_Visual
+P01,2.354.653,-63.255.069,Yanomami,850,Pista confirmada ligada a garimpo
+N01,2.355.147,-63.240.106,Yanomami,0,Hard Negative - Pátio de Garimpo / Heliponto (Não-Pista)
+N02,2.358.825,-63.194.472,Yanomami,0,Hard Negative - Cicatriz Linear de Garimpo / Frente de Lavra (Não-Pista)
+O01,2.376.936,-63.009.342,Yanomami - Alto Catrimani,1000,Pista Oficial SESAI/FUNAI (Controle para Cruzamento de Dados ANAC)
+P02,2.366.753,-63.168.481,Yanomami,950,Pista Clandestina Camuflada / Vegetação Secundária (Alvo para Análise no Infravermelho - NIR)
+P03,3.279.494,-63.719.414,Yanomami - Rio Uraricoera (Pista Majestade),900,Pista Clandestina Notória de Garimpo (Alvo com Etiqueta OSINT Deceptiva)
+P04,3.631.617,-63.727.228,Yanomami (Uraricoera),900,Pista Clandestina Ativa - Margem Uraricoera (Conectada ao Garimpo Tatuzão)
+O02,3.578.875,-63.741.039,Yanomami (Uraricoera),1000,Pista Oficial / Controle ANAC - Região Uraricoera (Validação de Falso Positivo)
+P05,3.660.928,-63.462.083,Yanomami (Uraricoera),850,Pista Clandestina Ativa - Solo Amarelo Alto Contraste (Alvo Ótimo YOLOv8)
+P06,3.552.867,-63.169.386,Yanomami (Waikás),950,Pista Clandestina Ativa - Epicentro de Conflito Waikás/Palimiú
+O03,3.330.200,-62.971.150,Yanomami (Comunidade Palimiú),700,Pista Oficial / Polo Base SESAI - Epicentro de Conflito Tático (Controle ANAC/FUNAI)
+P07,3.147.739,-62.230.339,Yanomami / Sul (Furo do Papagaio),950,Pista Clandestina Ativa - Isolada em Istmo Fluvial (Rota de Fuga Hídrica)
+N03,-7.962.789,-51.409.353,Kayapó / Pará (Garimpo Santillo),0,Hard Negative 03 - Complexo de Mineração e Estradas de Caçamba (Não-Pista)
+P08,-7.875.292,-51.386.011,Kayapó / Pará (Ourilândia),900,Pista Clandestina Ativa - Solo Vermelho/Kayapó (Expansão de Variância Geográfica)
+O04,1.742.056,-62.284.153,Yanomami (Missão Catrimani),1100,Pista Oficial / Apoio Humanitário - Missão Catrimani (Filtro de Tráfego Lícito)
+O05,2.835.631,-63.651.075,Yanomami / Roraima (Surucucu),1200,Base Militar 4º PEF / Aeroporto Surucucu (Geofencing de Segurança de Estado / Exército)
+O06,4.649.319,-58.686.653,Guiana / Essequibo (Iwokrama-Fairview),1000,Pista Oficial Transfronteiriça - Guiana (Controle Geopolítico / Validação de Jurisdição ICAO)
